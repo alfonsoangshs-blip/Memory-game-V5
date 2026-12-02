@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="menu-screen" class="menu-screen">
+      <h1>Memory Game</h1>
+      <p>Choose a difficulty to begin.</p>
+      <div id="game-menu">
+        <label for="difficulty">Difficulty:</label>
+        <select id="difficulty">
+          <option value="easy">Easy · 90 seconds</option>
+          <option value="medium" selected>Medium · 70 seconds</option>
+          <option value="hard">Hard · 50 seconds</option>
+        </select>
+        <button id="start-game" class="action-button" type="button">Start Game</button>
+      </div>
+    </section>
+
+    <section id="game-screen" hidden>
+      <header class="game-header">
+        <h1>Memory Game</h1>
+        <button id="back-to-menu" class="action-button secondary-button" type="button">Menu</button>
+      </header>
+      <div id="stats">
+        <p>Moves: <span id="moves">0</span></p>
+        <p>Score: <span id="score">0</span></p>
+        <p>Time: <span id="time" aria-label="Time remaining">1:00</span></p>
+      </div>
+      <div id="board" role="group" aria-label="Memory card board"></div>
+      <p id="message" aria-live="polite"></p>
+      <button id="restart" class="action-button" type="button">Restart</button>
+    </section>
+
+    <section id="result-screen" class="menu-screen result-screen" hidden>
+      <p class="eyebrow" id="result-kicker">Game complete</p>
+      <h1 id="result-title">You Win!</h1>
+      <p id="result-details"></p>
+      <div class="result-actions">
+        <button id="play-again" class="action-button" type="button">Play Again</button>
+        <button id="result-menu" class="action-button secondary-button" type="button">Menu</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js?v=10"></script>
+</body>
+</html>
